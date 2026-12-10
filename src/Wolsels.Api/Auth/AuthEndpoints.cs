@@ -165,7 +165,7 @@ public static class AuthEndpoints
                         ["language"] = [Texts.Get("Language.Unsupported")],
                     });
                 // Atomic upsert: two concurrent first saves (e.g. two tabs) must not both try to insert the row.
-                await db.Database.ExecuteSqlInterpolatedAsync($"""
+                await db.Database.ExecuteSqlAsync($"""
                     INSERT INTO "UserSettings" ("UserId", "Language") VALUES ({user.Id}, {code})
                     ON CONFLICT ("UserId") DO UPDATE SET "Language" = excluded."Language"
                     """, http.RequestAborted);
