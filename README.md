@@ -1,6 +1,6 @@
 # Wolsels backend
 
-REST API (ASP.NET Core / .NET 10, EF Core + SQLite) for Wolsels: wool stock, blends with blend ratios,
+REST API (ASP.NET Core / .NET 11, EF Core + SQLite) for Wolsels: wool stock, blends with blend ratios,
 spinning results (yield, yarn weight, plying, dyeing) and the production of raw wool by your own animals.
 
 Belongs with [wolsels_frontend](https://github.com/hjeverts/wolsels_frontend) and [wolsels_deploy](https://github.com/hjeverts/wolsels_deploy).

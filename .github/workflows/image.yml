@@ -64,7 +64,7 @@ jobs:
           ref: ${{ needs.resolve.outputs.sha }}
       - uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
       - run: dotnet test Wolsels.slnx -c Release
 
   # Only pushes the exact version; that way a build can never overwrite another version.
